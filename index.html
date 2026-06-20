@@ -1,0 +1,69 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Father's Day</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="scene">
+    <div class="ambient-glow"></div>
+
+    <section class="card-shell" aria-label="Father's Day card">
+      <div class="clock-badge" aria-hidden="true">
+        <div class="clock-face">
+          <span class="hand hour"></span>
+          <span class="hand minute"></span>
+          <span class="center-dot"></span>
+        </div>
+      </div>
+
+      <div class="envelope-wrap" id="envelopeWrap">
+        <div class="envelope-back"></div>
+        <div class="envelope-front"></div>
+        <div class="flap flap-left"></div>
+        <div class="flap flap-right"></div>
+
+        <div class="letter" id="letter">
+          <div class="letter-header">
+            <span class="tag">21/6</span>
+            <span class="tag alt">Happy Father’s Day</span>
+          </div>
+
+          <h1>Ba ơi,</h1>
+
+          <p>
+            Nhân dịp ngày Father’s Day (21/6), con chúc Ba luôn khỏe mạnh,
+            hạnh phúc, gặp nhiều may mắn, kiếm được nhiều đồng hồ xịn hơn,
+            công việc ổn định hơn nha.
+          </p>
+
+          <p class="signoff"></p>
+
+          <div class="mini-clock" aria-hidden="true">
+            <div class="mini-clock-face">
+              <span class="mini-hand mini-hour"></span>
+              <span class="mini-hand mini-minute"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="open-btn" id="toggleBtn" type="button" aria-expanded="false">
+        Open Envelope
+      </button>
+      <p class="hint">Tap to open / close</p>
+    </section>
+
+    <div class="floating-clocks" aria-hidden="true">
+      <span class="float-clock c1"></span>
+      <span class="float-clock c2"></span>
+      <span class="float-clock c3"></span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
